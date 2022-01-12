@@ -1,6 +1,6 @@
 # tmux
 
-Fantabuloso multiplexor de terminal. 100% recomendado si trabajas con varias terminales abiertas simultáneamente.
+Fantabuloso [[multiplexor|multiplexor]] de terminal. 100% recomendado si trabajas con varias terminales abiertas simultáneamente.
 
 El fichero de configuración está en `~/.tmux.conf`
 
@@ -12,4 +12,4 @@ Los cambios realizados son estos:
 
 
 # Volver
-Volver al inicio
+Volver al [[inicio|Home]]
