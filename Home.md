@@ -1,8 +1,6 @@
 # dotfiles wiki
 
-La configuración de [tmux](tmux) se ha modificado extensamente.  
-
-Esta página de la wiki se ha [creado usando markdown](markdown), lo que permite una edición rápida y sencilla.  
+La configuración de [tmux](tmux) se ha modificado extensamente.   
 
 ## Información sobre la licencia
 
