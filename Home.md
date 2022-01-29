@@ -1,7 +1,5 @@
 # dotfiles wiki
 
-Hola caracola, nada que ver por aquí.
-
 La configuración de [tmux](tmux) se ha modificado extensamente.
 
 ## Información sobre la licencia
